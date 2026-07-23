@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- 原厂远端保留（如需同步上游更新用） -->
+  <remote name="sophgo" fetch="git@github.com:sophgo/" review="git@github.com:sophgo/"/>
+  <!-- 自己的fork远端 -->
+  <remote name="mine" fetch="git@github.com:lingwei2023/" review="git@github.com:lingwei2023/"/>
+
+  <!-- 删掉原来的default，不再全局指定sophgo -->
+  <project remote="mine" name="bootloader-arm64_pm" path="ubuntu/bootloader-arm64" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="build_pm" path="build" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="buildroot-2021.05_pm" path="buildroot" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="cvi_rtsp_pm" path="cvi_rtsp" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="fsbl_pm" path="fsbl" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="host-tools_pm" path="host-tools" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="isp_pm" path="middleware/v2/modules/isp" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="isp-tool-daemon_pm" path="isp-tool-daemon" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="isp_tuning_pm" path="isp_tuning" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="libsophav_pm" path="libsophon/libsophav" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="libsophav_pm" path="sophon_media/libsophav" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="libsophon_pm" path="libsophon" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="linux_5.10_pm" path="linux_5.10" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="middleware_pm" path="middleware" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="osdrv_pm" path="osdrv" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="oss_pm" path="oss" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="ramdisk_pm" path="ramdisk" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="sophliteos_pm" path="sophliteos" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="sophon_media_pm" path="sophon_media" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="tdl_sdk_pm" path="tdl_sdk" revision="puman" upstream="puman" dest-branch="puman"/>
+  <project remote="mine" name="u-boot-2021.10_pm" path="u-boot-2021.10" revision="puman" upstream="puman" dest-branch="puman"/>
+</manifest>
