@@ -3,7 +3,7 @@
   <!-- 原厂远端保留（如需同步上游更新用） -->
   <remote name="sophgo" fetch="git@github.com:sophgo/" review="git@github.com:sophgo/"/>
   <!-- 自己的fork远端 -->
-  <remote name="mine" fetch="git@github.com:lingwei2023/" review="git@github.com:lingwei2023/"/>
+  <remote name="mine" fetch="git@github.com:puman-sdk-v2-0/" review="git@github.com:puman-sdk-v2-0/"/>
 
   <!-- 删掉原来的default，不再全局指定sophgo -->
   <project remote="mine" name="bootloader-arm64_pm" path="ubuntu/bootloader-arm64" revision="puman" upstream="puman" dest-branch="puman"/>
